@@ -21,7 +21,7 @@ public class aula1 {
  */
 
 
-String idade = "Minha idade e de 17 anos";
+String idade = "Minha idade e de 18 anos de idade";
 
 void main() {
 }
