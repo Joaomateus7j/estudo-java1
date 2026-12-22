@@ -12,7 +12,7 @@ public class Aula03TiposPrimitivosExercicios {
     public static void main(String[] args) {
 
         //--- Variáveis de Texto
-        String nome = "João mateus dos s";
+        String nome = "João mateus drantos";
         String endereco = "Rua simplico de souza euflasio, 450";
         String data = "06/06/2026";
         //Variáveis Numéricas
